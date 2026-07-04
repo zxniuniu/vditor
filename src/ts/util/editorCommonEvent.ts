@@ -114,6 +114,9 @@ export const scrollCenter = (vditor: IVditor) => {
 
 export const hotkeyEvent = (vditor: IVditor, editorElement: HTMLElement) => {
     editorElement.addEventListener("keydown", (event: KeyboardEvent & { target: HTMLElement }) => {
+        if (!event.isComposing && vditor.options.keydown) {
+            vditor.options.keydown(event);
+        }
         // hint: 上下选择
         if ((vditor.options.hint.extend.length > 1 || vditor.toolbar.elements.emoji) &&
             vditor.hint.select(event, vditor)) {
@@ -250,6 +253,9 @@ export const selectEvent = (vditor: IVditor, editorElement: HTMLElement) => {
                 } else {
                     if (vditor.currentMode === "wysiwyg" && vditor.options.comment.enable) {
                         vditor.wysiwyg.hideComment();
+                    }
+                    if (typeof vditor.options.unSelect === 'function') {
+                        vditor.options.unSelect();
                     }
                 }
             });

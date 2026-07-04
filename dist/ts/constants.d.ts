@@ -8,10 +8,11 @@ export declare abstract class Constants {
     static readonly CLASS_MENU_DISABLED: string;
     static readonly EDIT_TOOLBARS: string[];
     static readonly CODE_THEME: string[];
-    static readonly CODE_LANGUAGES: string[];
+    static readonly ALIAS_CODE_LANGUAGES: string[];
     static readonly CDN = "https://fastly.jsdelivr.net/gh/zxniuniu/vditor@latest";
     static readonly MARKDOWN_OPTIONS: {
         autoSpace: boolean;
+        gfmAutoLink: boolean;
         codeBlockPreview: boolean;
         fixTermTypo: boolean;
         footnotes: boolean;
@@ -22,11 +23,14 @@ export declare abstract class Constants {
         mathBlockPreview: boolean;
         paragraphBeginningSpace: boolean;
         sanitize: boolean;
+        sub: boolean;
+        sup: boolean;
         toc: boolean;
     };
     static readonly HLJS_OPTIONS: {
         enable: boolean;
         lineNumber: boolean;
+        defaultLang: string;
         style: string;
     };
     static readonly MATH_OPTIONS: IMath;
