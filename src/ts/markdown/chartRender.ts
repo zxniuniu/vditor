@@ -9,7 +9,7 @@ declare const echarts: {
 export const chartRender = (element: (HTMLElement | Document) = document, cdn = Constants.CDN, theme: string) => {
     const echartsElements = chartRenderAdapter.getElements(element);
     if (echartsElements.length > 0) {
-		var echartsUrl = cdn.startsWith('http') ? 'https://fastly.jsdelivr.net/npm/echarts@5.4.1/dist/echarts.min.js' : cdn + '/dist/js/echarts/echarts.min.js';
+		var echartsUrl = cdn.startsWith('http') ? 'https://fastly.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js' : cdn + '/dist/js/echarts/echarts.min.js';
         addScript(echartsUrl, "vditorEchartsScript").then(() => {
             echartsElements.forEach((e: HTMLDivElement) => {
                 if (e.parentElement.classList.contains("vditor-wysiwyg__pre") ||

@@ -2887,7 +2887,7 @@ var chartRender = function (element, cdn, theme) {
     if (cdn === void 0) { cdn = _constants__WEBPACK_IMPORTED_MODULE_0__/* .Constants.CDN */ .g.CDN; }
     var echartsElements = _adapterRender__WEBPACK_IMPORTED_MODULE_1__.chartRenderAdapter.getElements(element);
     if (echartsElements.length > 0) {
-        var echartsUrl = cdn.startsWith('http') ? 'https://fastly.jsdelivr.net/npm/echarts@5.4.1/dist/echarts.min.js' : cdn + '/dist/js/echarts/echarts.min.js';
+        var echartsUrl = cdn.startsWith('http') ? 'https://fastly.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js' : cdn + '/dist/js/echarts/echarts.min.js';
         (0,_util_addScript__WEBPACK_IMPORTED_MODULE_2__/* .addScript */ .G)(echartsUrl, "vditorEchartsScript").then(function () {
             echartsElements.forEach(function (e) {
                 if (e.parentElement.classList.contains("vditor-wysiwyg__pre") ||
