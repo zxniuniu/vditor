@@ -26,7 +26,7 @@ export const chartRender = (element: (HTMLElement | Document) = document, cdn = 
                     if (e.getAttribute("data-processed") === "true") {
                         return;
                     }
-                                     
+
                     // const option = JSON.parse(text);
                     // echarts.init(e, theme === "dark" ? "dark" : undefined).setOption(option);
                     // 替换默认逻辑为以下代码，此行删除前后的空白字符

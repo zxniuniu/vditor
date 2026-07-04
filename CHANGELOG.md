@@ -1,8 +1,222 @@
 ## Vditor change log
 
 ### 升级
+
+* 3.11
+  * 添加 options.preview.markdown.sup
+  * 添加 options.preview.markdown.sub
+  * 添加 options.customWysiwygToolbar
+  * 添加 options.upload.base64ToLink
+  * 添加 options.upload.xhr
+  * 添加 options.upload.cancel
+* 3.10
+  * 添加 options.unSelect
 * 3.9
+  * 添加 insertEmptyBlock
+  * 添加 markmapRender 方法
+  * 添加 SMILESRender 方法
+  * 添加 insertMD 方法
+  * 添加 options.upload.renderLinkDest
+  * 添加 options.preview.math.mathJaxOptions
+  * 添加 hljs.langs
+  * 添加 option.keydown
   * 添加 option.link 和 options.image
+  * 添加 hljs.defaultLang
+  * 添加 hljs.renderMenu
+  * 添加 preview.render.media.enable
+  * 添加 updateToolbarConfig
+
+### TODO
+
+* [open issues](https://github.com/Vanessa219/vditor/issues)
+
+### v3.11.3 / 2025-09
+
+* [添加 `options.preview.markdown.sup/sub` 对上下标的配置](https://github.com/Vanessa219/vditor/pull/1853) `引入特性`
+* [升级 mermaid.js 11.6.0 至 11.11.0](https://github.com/Vanessa219/vditor/issues/1857) `改进功能`
+
+### v3.11.2 / 2025-09-02
+
+* [上标下标输入异常](https://github.com/Vanessa219/vditor/issues/1822) `修复缺陷`
+* [添加 `customWysiwygToolbar` 方法对 wysiwyg 模式下的工具栏进行自定义](https://github.com/Vanessa219/vditor/issues/1849) `引入特性`
+* [特定情况下工具栏图标无法正常加载](https://github.com/Vanessa219/vditor/issues/1846) `兼容性`
+* [改进粘贴 markdown 导致的 XSS](https://github.com/Vanessa219/vditor/issues/1827) `改进功能`
+* [支持西班牙语和越南语](https://github.com/Vanessa219/vditor/pull/1828) `引入特性`
+* [支持粘贴含有图文的 Word](https://github.com/Vanessa219/vditor/pull/1830) `引入特性`
+* [改进列表内粘贴列表](https://github.com/Vanessa219/vditor/issues/1832) `改进功能`
+
+### v3.11.1 / 2025-05-27
+
+* [支持德语](https://github.com/Vanessa219/vditor/pull/1816) `文档相关`
+* [订正多语言（英语）中的 `delete-column` 和 `delete-row`](https://github.com/Vanessa219/vditor/pull/1811) `文档相关`
+* [更新 LICENSE](https://github.com/Vanessa219/vditor/pull/1812) `文档相关`
+* [添加 `options.upload.xhr` 回调](https://github.com/Vanessa219/vditor/issues/1808) `引入特性`
+* [待办列表回车换行错误](https://github.com/Vanessa219/vditor/issues/1789) `修复缺陷`
+
+### v3.11.0 / 2025-04-09
+
+* [添加 `options.upload.cancel` 回调](https://github.com/Vanessa219/vditor/issues/1791) `引入特性`
+* [修复代码行号对不齐](https://github.com/Vanessa219/vditor/issues/1786) `修复缺陷`
+* [mermaid 升级至 11.6.0](https://github.com/Vanessa219/vditor/issues/1140) `开发重构`
+* [初始化后立即 `destroy` 不再进行 `after` 的回调](https://github.com/Vanessa219/vditor/issues/1790) `改进功能`
+* [点击复制按钮不展开编辑区域](https://github.com/Vanessa219/vditor/issues/1768) `改进功能`
+* [添加 `unSelect` 回调](https://github.com/Vanessa219/vditor/pull/1775) `改进功能`
+
+### v3.10.9 / 2025-02-11
+
+* [任务列表中的无序列表回车异常](https://github.com/Vanessa219/vditor/issues/1754) `修复缺陷`
+* [添加 `insertEmptyBlock` 方法](https://github.com/Vanessa219/vditor/pull/1745) `开发重构`
+* [撤销后图表会重复](https://github.com/Vanessa219/vditor/issues/1738) `修复缺陷`
+* [设置 defaultLang 之后，指定代码失效](https://github.com/Vanessa219/vditor/issues/1728) `修复缺陷`
+
+### v3.10.8 / 2024-12-03
+
+* [任务列表勾选和取消勾选时保持背景色不变](https://github.com/Vanessa219/vditor/issues/1721) `改进功能`
+* [代码块主题预览失效](https://github.com/Vanessa219/vditor/issues/1722) `修复缺陷`
+* [带 tag 的数学公式会出现滚动条](https://github.com/Vanessa219/vditor/issues/1710) `改进功能`
+* [行内公式撤销异常](https://github.com/Vanessa219/vditor/issues/1706) `修复缺陷`
+* [改进俄语](https://github.com/Vanessa219/vditor/pull/1702) `文档相关`
+
+### v3.10.7 / 2024-10-15
+
+* [支持化学物质结构渲染](https://github.com/Vanessa219/vditor/issues/1158) `引入特性`
+* [内容为空时使用工具栏插入表情错误](https://github.com/Vanessa219/vditor/issues/1662) `修复缺陷`
+* [更新 hljs，支持更多的语言和外观](https://github.com/Vanessa219/vditor/issues/1680) `改进功能`
+* [撤销后 echart 无法渲染](https://github.com/Vanessa219/vditor/issues/1673) `修复缺陷`
+
+### v3.10.6 / 2024-09-11
+
+* [支持 echarts 中执行函数](https://github.com/Vanessa219/vditor/issues/1672) `改进功能`
+* [井号后输入空格就渲染标题](https://github.com/Vanessa219/vditor/issues/729) `改进功能`
+* [ir 模式下标题删除报错](https://github.com/Vanessa219/vditor/issues/1666) `修复缺陷`
+* [升级 echarts 至 5.5.1](https://github.com/Vanessa219/vditor/issues/1664) `开发重构`
+* [添加 `insertMD` 方法](https://github.com/Vanessa219/vditor/issues/1640) `引入特性`
+
+### v3.10.5 / 2024-08-09
+
+* [添加 `upload.renderLinkDest` 用于扩展粘贴时图片链接的处理](https://github.com/Vanessa219/vditor/issues/1186) `引入特性`
+* [图标配置为 `material` 时，列表反向缩进与缩进的图标错误](https://github.com/Vanessa219/vditor/issues/1656) `修复缺陷`
+* [提供非混淆版本的产物代码](https://github.com/Vanessa219/vditor/issues/1653) `开发重构`
+* [Bump ws from 6.2.2 to 6.2.3](https://github.com/Vanessa219/vditor/pull/1635) `dependencies`
+* [支持 SV 模式下列表的反向缩进](https://github.com/Vanessa219/vditor/pull/1630) `引入特性`
+* [添加 `updateToolbarConfig` 方法](https://github.com/Vanessa219/vditor/issues/1627) `引入特性`
+
+### v3.10.4 / 2024-04-16
+
+* [移动端支持划选阅读](https://github.com/Vanessa219/vditor/issues/1611) `改进功能`
+* [改进代码样式外链地址匹配规则](https://github.com/Vanessa219/vditor/pull/1607) `改进功能`
+* [移动端预览模式下点击复制代码不弹起键盘](https://github.com/Vanessa219/vditor/issues/1603) `改进功能`
+* [大纲对不齐](https://github.com/Vanessa219/vditor/issues/1591) `改进功能`
+* [options.preview.hljs.linenumber 设置为 true 时复制按钮消失](https://github.com/Vanessa219/vditor/issues/1601) `修复缺陷`
+
+### v3.10.3 / 2024-04-02
+
+* [⬆️ Bump express from 4.17.3 to 4.19.2](https://github.com/Vanessa219/vditor/pull/1594) `dependencies`
+* [id 不存在时给出对应提示](https://github.com/Vanessa219/vditor/issues/1562) `改进功能`
+* [https 下请求 plantuml 会被阻止](https://github.com/Vanessa219/vditor/pull/1586) `改进功能`
+* [拼写错误](https://github.com/Vanessa219/vditor/issues/1588) `文档相关`
+* [⬆️ Bump webpack-dev-middleware from 5.3.1 to 5.3.4](https://github.com/Vanessa219/vditor/pull/1590) `dependencies`
+* [添加 `preview.render.media.enable` 参数](https://github.com/Vanessa219/vditor/issues/1583) `引入特性`
+
+### v3.10.2 / 2024-03-19
+
+* [使用 object 内嵌 plantuml 以支持特殊语法](https://github.com/Vanessa219/vditor/pull/1579) `改进功能`
+* [⬆️ Bump follow-redirects from 1.15.4 to 1.15.6](https://github.com/Vanessa219/vditor/pull/1582) `dependencies`
+* [改进 bilibili 视频网站解析](https://github.com/Vanessa219/vditor/issues/1581) `改进功能`
+* [改进松散模式下的列表展现](https://github.com/Vanessa219/vditor/issues/1575) `改进功能`
+* [mermaid 图表渲染自适应](https://github.com/Vanessa219/vditor/issues/1574) `改进功能`
+
+### v3.10.1 / 2024-03-05
+
+* [`insertValue` 后无法回车](https://github.com/Vanessa219/vditor/issues/1566) `修复缺陷`
+* [IR 模式滚动时隐藏代码块语言提示](https://github.com/Vanessa219/vditor/issues/1567) `改进功能`
+* [内容为空时回车禁止光标跳动](https://github.com/Vanessa219/vditor/issues/1565) `开发重构`
+* [⬆️ Bump ip from 1.1.5 to 1.1.9](https://github.com/Vanessa219/vditor/pull/1563) `开发重构`
+* [WYSIWYG 模式下链接包含粗体无法打开](https://github.com/Vanessa219/vditor/issues/1560) `改进功能`
+* [添加 options.preview.hljs.renderMenu 方法](https://github.com/Vanessa219/vditor/issues/1553) `引入特性`
+
+### v3.9.9 / 2024-01-30
+
+* [导出 PDF 时主题错误](https://github.com/Vanessa219/vditor/issues/1549) `修复缺陷`
+* [改进表格中行内数学公式 `|` 的渲染](https://github.com/Vanessa219/vditor/issues/1550) `改进功能`
+* [wysiwyg 模式下通过输入框修改元素属性时触发 input](https://github.com/Vanessa219/vditor/issues/1542) `改进功能`
+* [自定义渲染器支持](https://github.com/Vanessa219/vditor/issues/1540) `引入特性`
+
+### v3.9.8 / 2023-12-26
+
+* [多语言加载失败后给出相关提示](https://github.com/Vanessa219/vditor/issues/1531) `改进功能`
+* [导出 PDF 时 CDN 配置不生效](https://github.com/Vanessa219/vditor/pull/1529) `修复缺陷`
+* [sv 模式中在脚注下方输入文本出现渲染错误](https://github.com/Vanessa219/vditor/issues/1518) `修复缺陷`
+* [KaTeX 渲染支持 macros](https://github.com/Vanessa219/vditor/issues/1519) `引入特性`
+* [简化 CDN 配置](https://github.com/Vanessa219/vditor/issues/1522) `改进功能`
+
+### v3.9.7 / 2023-12-14
+
+* [改进带端口的超链接解析](https://github.com/Vanessa219/vditor/issues/1513) `改进功能`
+* [优化代码块复制功能的渲染性能](https://github.com/Vanessa219/vditor/pull/1502) `开发重构`
+* [tipPosition 设置在取消全屏后失效](https://github.com/Vanessa219/vditor/issues/1491) `修复缺陷`
+
+### v3.9.6 / 2023-09-26
+
+* [预览页面渲染错误](https://github.com/Vanessa219/vditor/pull/1475/files) `修复缺陷`
+* [markmap 生产环境路径错误](https://github.com/Vanessa219/vditor/issues/1467) `修复缺陷`
+* [insertValue 后光标移动到插入的字符串之后](https://github.com/Vanessa219/vditor/issues/1464) `改进功能`
+* [preview.actions 为空不渲染工具栏](https://github.com/Vanessa219/vditor/issues/1453) `改进功能`
+* [MathJax 支持传入其他配置项](https://github.com/Vanessa219/vditor/issues/1453) `引入特性`
+
+### v3.9.5 / 2023-08-29
+
+* [换行+冒号会被识别为表格](https://github.com/Vanessa219/vditor/issues/1460) `修复缺陷`
+* [自定义代码块语言](https://github.com/Vanessa219/vditor/issues/1459) `引入特性`
+* [编辑器全票后双击图片无法放大](https://github.com/Vanessa219/vditor/issues/1437) `修复缺陷`
+* [⬆️ Bump word-wrap from 1.2.3 to 1.2.4](https://github.com/Vanessa219/vditor/pull/1436) `dependencies`
+* [IR 模式下输入 `<!--` 后报错](https://github.com/Vanessa219/vditor/issues/1431) `修复缺陷`
+* [改进预览界面复制提示](https://github.com/Vanessa219/vditor/pull/1429) `改进功能`
+
+### v3.9.4 / 2023-06-20
+
+* [支持自动链接配置 `gfmAutoLink`](https://github.com/Vanessa219/vditor/issues/1422) `引入特性`
+* [订正多语言繁体中的文案错误](https://github.com/Vanessa219/vditor/pull/1421) `文档相关`
+* [修正多语言中英语的错误](https://github.com/Vanessa219/vditor/pull/1416) `文档相关`
+* [IR, SV 模式下输入内容后立即点击工具栏下拉无反应](https://github.com/Vanessa219/vditor/issues/1414) `改进功能`
+* [为 `button` 添加 `type` 属性](https://github.com/Vanessa219/vditor/pull/1410) `开发重构`
+* [XSS 代码注入漏洞 - 表单](https://github.com/Vanessa219/vditor/issues/1412) `修复缺陷`
+* [XSS 代码注入漏洞 - meta](https://github.com/Vanessa219/vditor/issues/1411) `修复缺陷`
+
+### v3.9.3 / 2023-05-23
+
+* [XSS 代码注入漏洞 - 链接](https://github.com/Vanessa219/vditor/issues/1401) `修复缺陷`
+* [XSS 代码注入漏洞 - iframe](https://github.com/Vanessa219/vditor/issues/1400) `修复缺陷`
+* [添加`keydown`回调](https://github.com/Vanessa219/vditor/issues/1397) `引入特性`
+* [输入内容后立即点击工具栏下拉无反应](https://github.com/Vanessa219/vditor/issues/1391) `改进功能`
+* [XSS 代码注入漏洞](https://github.com/Vanessa219/vditor/issues/1395) `修复缺陷`
+* [支持葡萄牙语](https://github.com/Vanessa219/vditor/pull/1394) `引入特性`
+
+### v3.9.2 / 2023-04-11
+
+* [代码高亮不指定语言时使用 hljs.defaultLang 进行渲染](https://github.com/Vanessa219/vditor/issues/1382) `引入特性`
+* [选中文本后粘贴网址自动生成链接](https://github.com/Vanessa219/vditor/issues/1301) `改进功能`
+* [情景菜单输入框中 Esc/alt+Enter/Enter 可将光标设置到编辑器中](https://github.com/Vanessa219/vditor/issues/1302) `改进功能`
+* [文本选中弹出组件 speech 位置被多屏影响](https://github.com/Vanessa219/vditor/issues/1373) `改进功能`
+* [更新补充 JSDoc](https://github.com/Vanessa219/vditor/pull/1374) `文档相关`
+
+### v3.9.1 / 2023-03-14
+
+* [新增法语](https://github.com/Vanessa219/vditor/pull/1365) `引入特性`
+* [新增瑞士语](https://github.com/Vanessa219/vditor/pull/1359) `引入特性`
+* [代码块下一行的标题前输入中文时内容会跑到代码块里面](https://github.com/Vanessa219/vditor/issues/1356) `修复缺陷`
+* [连续插入多个列表，控制台报错](https://github.com/Vanessa219/vditor/issues/1343) `修复缺陷`
+* [IR 模式选择内容设置为代码块时异常](https://github.com/Vanessa219/vditor/issues/1354) `修复缺陷`
+
+### v3.9.0 / 2023-01-15
+
+* [1345](https://github.com/Vanessa219/vditor/issues/1345) 移除复制代码块末尾的换行 `改进功能`
+* [1348](https://github.com/Vanessa219/vditor/pull/1348) 新增链接和图片处理接口 `引入特性`
+* [1342](https://github.com/Vanessa219/vditor/pull/1342) 初始化后不自动聚焦 `改进功能`
+* [1341](https://github.com/Vanessa219/vditor/pull/1341) 支持 markmap `引入特性`
+* [1335](https://github.com/Vanessa219/vditor/issues/1335) 嵌入 Iframe 时无法导出 PDF `修复缺陷`
+
+### 历史版本升级记录
 * 3.8
   * 添加 plantumlRender 方法
   * options.input 移除 previewElement 参数
@@ -23,10 +237,10 @@
   * `options.outline` 修改为 `{ enable: boolean, position: "left" | "right" }`
   * `toolbar.click` 参数修改为 `event: Event, vditor: IVditor`
 * 3.6
- * `options.preview.actions` 添加 `tooltip`
- * `mermaidRender` 添加 `theme` 参数
- * `mindmapRender` 添加 `theme` 参数
- * `chartRender` 添加 `theme` 参数
+  * `options.preview.actions` 添加 `tooltip`
+  * `mermaidRender` 添加 `theme` 参数
+  * `mindmapRender` 添加 `theme` 参数
+  * `chartRender` 添加 `theme` 参数
 * 3.5
   * `mermaidRender` 移除 `className` 参数
 * 3.4
@@ -76,19 +290,19 @@
 * v1.9
   * preview 静态方法参数修改为 `(previewElement: HTMLDivElement, markdown: string, options?: IPreviewOptions)`，其中参数 `IPreviewOptions` 修改为
     ```ts
-       anchor?: boolean;
-       className?: string;
-       customEmoji?: { [key: string]: string };
-       lang?: (keyof II18nLang);
-       emojiPath?: string;
-       hljs?: {
-          lineNumber?: boolean;
-          style?: string;
-          enable?: boolean;
-       };
-       speech?: {
-           enable?: boolean
-       }
+        anchor?: boolean;
+        className?: string;
+        customEmoji?: { [key: string]: string };
+        lang?: (keyof II18nLang);
+        emojiPath?: string;
+        hljs?: {
+            lineNumber?: boolean;
+            style?: string;
+            enable?: boolean;
+        };
+        speech?: {
+            enable?: boolean
+        }
     ```
   * highlightRender 参数修改为 `(hljs?: IHljs, element?: HTMLElement | Document)`
 * v1.8
@@ -100,24 +314,6 @@
 * v1.7
   * `option.preivew.show?: boolean` => `option.preivew.mode?: string`
   * 移除 `option.editorName`
-
-### TODO
-
-* [open issues](https://github.com/Vanessa219/vditor/issues)
-
-### v3.9.1 / 2023-03
-
-* [代码块下一行的标题前输入中文时内容会跑到代码块里面](https://github.com/Vanessa219/vditor/issues/1356) `修复缺陷`
-* [连续插入多个列表，控制台报错](https://github.com/Vanessa219/vditor/issues/1343) `修复缺陷`
-* [IR 模式选择内容设置为代码块时异常](https://github.com/Vanessa219/vditor/issues/1354) `修复缺陷`
-
-### v3.9.0 / 2023-01-15
-
-* [1345](https://github.com/Vanessa219/vditor/issues/1345) 移除复制代码块末尾的换行 `改进功能`
-* [1348](https://github.com/Vanessa219/vditor/pull/1348) 新增链接和图片处理接口 `引入特性`
-* [1342](https://github.com/Vanessa219/vditor/pull/1342) 初始化后不自动聚焦 `改进功能`
-* [1341](https://github.com/Vanessa219/vditor/pull/1341) 支持 markmap `引入特性`
-* [1335](https://github.com/Vanessa219/vditor/issues/1335) 嵌入 Iframe 时无法导出 PDF `修复缺陷`
 
 ### v3.8.18 / 2022-11-01
 
